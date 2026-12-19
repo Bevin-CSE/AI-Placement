@@ -77,7 +77,7 @@ export default function TavusInterviewer({
   if (!conversationUrl) {
     return (
       <div
-        className={`flex min-h-[600px] w-full items-center justify-center rounded-3xl bg-black text-white ${className}`}
+        className={`flex min-h-[600px],w-full items-center justify-center rounded-3xl bg-black text-white ${className}`}
       >
         Connecting to AI interviewer...
       </div>

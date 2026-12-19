@@ -1,5 +1,5 @@
 import re
-import pymupdf
+from pypdf import PdfReader
 
 from app.algorithms.constraint_propagation import (
     constraint_propagation
@@ -50,13 +50,11 @@ def extract_text_from_pdf(pdf_path):
     Extract readable text from a resume PDF.
     """
 
-    document = pymupdf.open(pdf_path)
+    reader = PdfReader(pdf_path)
     text = ""
 
-    for page in document:
-        text += page.get_text("text")
-
-    document.close()
+    for page in reader.pages:
+        text += page.extract_text() or ""
 
     return text
 
