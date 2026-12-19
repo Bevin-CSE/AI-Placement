@@ -14,6 +14,7 @@ app = FastAPI(title="AI Placement Mentor")
 origins = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://ai-placement-puce.vercel.app",
 ]
 
 

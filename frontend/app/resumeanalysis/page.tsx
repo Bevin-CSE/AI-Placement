@@ -152,8 +152,8 @@ function CompanyLogo({ company }: { company: string }) {
 /*                                  CONSTANTS                                 */
 /* -------------------------------------------------------------------------- */
 
-const API_BASE_URL = 'http://127.0.0.1:8000';
-const ANALYZE_ENDPOINT = `${API_BASE_URL}/resume/analyze`;
+const API_BASE_URL =
+  process.env.NEXT_PUBLIC_API_URL || 'http://127.0.0.1:8000';const ANALYZE_ENDPOINT = `${API_BASE_URL}/resume/analyze`;
 
 const MAX_FILE_SIZE = 10 * 1024 * 1024;
 const ACTIVE_HREF = '/resumeanalysis';
